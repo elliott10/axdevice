@@ -17,7 +17,7 @@ memory_addr = "0.3"
 axvmconfig = { git = "https://github.com/arceos-hypervisor/axvmconfig.git", default-features = false }
 axaddrspace = { git = "https://github.com/arceos-hypervisor/axaddrspace.git" }
 axdevice_base = { git = "https://github.com/arceos-hypervisor/axdevice_crates.git" }
-range-alloc = { git = "https://github.com/arceos-hypervisor/range-alloc.git" }
+range-alloc = { git = "https://github.com/elliott10/range-alloc.git", rev = "fc826e54" }
 
 [target.'cfg(target_arch = "aarch64")'.dependencies]
 arm_vgic = { git = "https://github.com/arceos-hypervisor/arm_vgic.git" }
