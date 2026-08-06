@@ -126,7 +126,7 @@ impl AxVmDevices {
     /// According the emu_configs to init every  specific device
     fn init(this: &mut Self, emu_configs: &Vec<EmulatedDeviceConfig>) {
         for config in emu_configs {
-            match EmuDeviceType::from_usize(config.emu_type) {
+            match EmuDeviceType::from_usize(config.emu_type.clone() as usize) {
                 EmuDeviceType::EmuDeviceTInterruptController => {
                     #[cfg(target_arch = "aarch64")]
                     {
